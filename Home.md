@@ -59,3 +59,6 @@ O processo principal gira em torno do **registro contínuo de despesas**, com o 
 Esse fluxo visa promover **educação financeira, organização e autonomia**, servindo tanto para indivíduos quanto para pequenos núcleos familiares.
 
 ### 2.1 Modelo de Negócio Proposto
+
+![BPMN To Be 1](https://github.com/user-attachments/assets/de8ba30d-27ea-4268-b40b-315ee4320e83)
+Imagem 2: Diagrama BPMN “To be”
