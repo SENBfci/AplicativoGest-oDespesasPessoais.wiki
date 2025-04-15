@@ -1,4 +1,4 @@
-# Plataforma de Gerenciamento e Alocação de Funcionários no Centro de Triagem de Logística
+# Aplicativo de Gestão de Despesas Pessoais
 
 ## Faculdade de Computação e Informática  
 **Curso:** Ciência da Computação  
