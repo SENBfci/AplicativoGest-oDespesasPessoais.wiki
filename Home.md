@@ -41,8 +41,7 @@ Existe a necessidade de uma ferramenta acessível, intuitiva e prática, que cen
 
 ### 1.2 Visão Atual do Negócio
 
-![BPMN As Is](https://github.com/user-attachments/assets/d4cf69c3-c9af-4e1a-9dd7-18d9c0e2a5af)
-
+![BPMN As Is (1)](https://github.com/user-attachments/assets/535b2961-cf10-4a31-baa7-f1e04ad99f4a)
 Imagem 1: Diagrama BPMN “As is”
 
 ## 2. Contexto de Negócio e Processos
