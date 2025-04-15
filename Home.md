@@ -44,12 +44,6 @@ Existe a necessidade de uma ferramenta acessível, intuitiva e prática, que cen
 Imagem 1: Diagrama BPMN “As is”
 
 ## 2. Contexto de Negócio e Processos
-Perfeito! Aqui está a seção sobre **Contexto de Negócio e Processos**, direta e objetiva:
-
----
-
-## 1.3 Contexto de Negócio e Processos
-
 O controle financeiro pessoal é uma prática essencial para garantir estabilidade econômica, mas ainda é realizado de forma **desestruturada** por grande parte da população. Usuários costumam **anotar despesas em cadernos, planilhas ou simplesmente confiar na memória**, o que dificulta a **organização, análise e planejamento financeiro**.
 
 O aplicativo de controle de despesas surge nesse contexto como uma **solução digital acessível**, voltada a **usuários comuns sem conhecimento técnico em finanças**, que desejam registrar seus gastos diários, organizá-los por categoria, acompanhar saldos, e entender onde e como seu dinheiro está sendo utilizado.
