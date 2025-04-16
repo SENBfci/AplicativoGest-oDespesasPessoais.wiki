@@ -62,3 +62,45 @@ Esse fluxo visa promover **educação financeira, organização e autonomia**, s
 
 ![BPMN To Be 1](https://github.com/user-attachments/assets/de8ba30d-27ea-4268-b40b-315ee4320e83)
 Imagem 2: Diagrama BPMN “To be”
+
+### 3.5	Requisitos Funcionais
+
+ID | Requisito Funcional
+-- | --
+RF01 | O sistema deve permitir o cadastro de novos usuários com nome, e-mail e senha.
+RF02 | O sistema deve permitir o login do usuário com e-mail e senha.
+RF03 | O sistema deve permitir que o usuário cadastre transações de receita e despesa.
+RF04 | O sistema deve permitir que o usuário selecione a conta (carteira, banco, cartão) associada à transação.
+RF05 | O sistema deve permitir que o usuário categorize cada transação (ex: alimentação, transporte).
+RF06 | O sistema deve atualizar automaticamente os saldos das contas após cada transação.
+RF07 | O sistema deve permitir o upload ou captura de imagem de comprovantes.
+RF08 | O sistema deve extrair dados automaticamente dos comprovantes utilizando OCR.
+RF09 | O sistema deve detectar automaticamente o tipo de transação (receita ou despesa) com base no comprovante.
+RF10 | O sistema deve sugerir automaticamente uma categoria para a transação baseada no conteúdo do comprovante.
+RF11 | O sistema deve gerar relatórios e gráficos de despesas e receitas por período e categoria.
+RF12 | O sistema deve permitir que o usuário defina metas de gastos por categoria.
+RF13 | O sistema deve comparar as transações com as metas definidas e gerar alertas.
+RF14 | O sistema deve notificar o usuário por meio de alertas sobre gastos excessivos ou atingimento de metas.
+RF15 | O sistema deve permitir a edição e exclusão de transações existentes.
+RF16 | O sistema deve gerar um resumo financeiro mensal (total de receitas, despesas e saldo).
+RF17 | O sistema deve disponibilizar os dados financeiros históricos por mês.
+RF18 | O sistema deve garantir que cada usuário visualize apenas seus próprios dados.
+
+
+### 3.6	Requisitos Não Funcionais
+
+ID | Requisito Não Funcional
+-- | --
+RNF01 | O sistema deve estar disponível 24 horas por dia, 7 dias por semana.
+RNF02 | O sistema deve armazenar dados em um banco de dados seguro e com backup periódico.
+RNF03 | O sistema deve responder a qualquer solicitação do usuário em até 2 segundos.
+RNF04 | O sistema deve suportar pelo menos 10.000 usuários simultâneos.
+RNF05 | O sistema deve criptografar senhas dos usuários utilizando algoritmo seguro (ex: bcrypt).
+RNF06 | O sistema deve utilizar autenticação segura (ex: JWT ou OAuth 2.0).
+RNF07 | O sistema deve ser responsivo e funcionar em dispositivos Android e iOS.
+RNF08 | O sistema deve possuir design acessível, com contraste adequado e suporte a leitores de tela.
+RNF09 | O sistema deve ser compatível com navegadores modernos e dispositivos móveis.
+RNF10 | O sistema deve registrar logs de erro e falhas para monitoramento e auditoria.
+RNF11 | O OCR deve ter precisão mínima de 90% na leitura dos comprovantes.
+RNF12 | O sistema deve ter suporte multilíngue, inicialmente em português e inglês.
+
