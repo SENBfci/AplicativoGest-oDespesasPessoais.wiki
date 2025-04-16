@@ -69,6 +69,9 @@ Imagem 2: Diagrama BPMN “To be”
 
 ### 3.1	Diagrama de Casos de Uso
 
+![Caso de Uso](https://github.com/user-attachments/assets/19d86d88-7613-4333-8da4-fdb99a4b9a8a)
+Imagem 2: Diagrama de Casos de Uso
+
 ### 3.2	Especificação do Cenário de Caso de Uso
 
 ### 3.3	Diagrama de Estados
