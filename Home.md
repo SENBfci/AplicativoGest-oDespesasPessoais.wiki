@@ -108,6 +108,70 @@ Pós-condições | O usuário está cadastrado e pronto para fazer login.
 
 ---
 
+#### **UC04 - Capturar Comprovante**
+| Item               | Descrição                                                    |
+|--------------------|--------------------------------------------------------------|
+| **Atores**         | Usuário                                                      |
+| **Pré-condições**  | O usuário deve estar autenticado no sistema e ter acesso à tela de registrar transação. |
+| **Fluxo Principal**| 1. O usuário clica no ícone para capturar um comprovante de compra. <br> 2. O sistema abre a câmera do dispositivo para tirar a foto. <br> 3. O usuário tira a foto do comprovante. <br> 4. O sistema exibe uma pré-visualização da imagem capturada. <br> 5. O usuário confirma a foto ou pode tentar novamente. |
+| **Fluxo Alternativo**| 1a. Caso a foto não seja legível ou esteja fora de foco, o sistema solicita ao usuário tentar novamente. |
+| **Pós-condições**  | A imagem do comprovante é salva no sistema e está pronta para ser processada (OCR). |
+
+---
+
+#### **UC05 - Extrair Dados via OCR**
+| Item               | Descrição                                                    |
+|--------------------|--------------------------------------------------------------|
+| **Atores**         | Sistema de OCR                                               |
+| **Pré-condições**  | O usuário deve ter capturado um comprovante com sucesso.     |
+| **Fluxo Principal**| 1. O sistema recebe a imagem do comprovante. <br> 2. O sistema executa a extração de texto utilizando OCR (Reconhecimento Óptico de Caracteres). <br> 3. O sistema extrai dados como valor, data e estabelecimento. <br> 4. O sistema valida os dados extraídos (se necessário). |
+| **Fluxo Alternativo**| 1a. Caso o OCR não consiga ler o valor corretamente, o sistema solicita ao usuário que revise ou insira o valor manualmente. <br> 1b. Caso o OCR não consiga identificar a data ou estabelecimento, o sistema solicita ao usuário que preencha esses dados. |
+| **Pós-condições**  | Os dados extraídos do comprovante estão prontos para serem processados. |
+
+---
+
+#### **UC06 - Detectar Tipo/Categoria**
+| Item               | Descrição                                                    |
+|--------------------|--------------------------------------------------------------|
+| **Atores**         | Sistema                                                      |
+| **Pré-condições**  | O sistema já extraiu dados do comprovante (como valor, data e estabelecimento). |
+| **Fluxo Principal**| 1. O sistema analisa os dados extraídos (nome do estabelecimento, valor). <br> 2. O sistema tenta associar automaticamente a categoria (ex: "iFood" → Alimentação, "Uber" → Transporte). <br> 3. O sistema sugere a categoria ao usuário. |
+| **Fluxo Alternativo**| 1a. Caso o sistema não consiga identificar a categoria automaticamente, o sistema solicita ao usuário que escolha a categoria manualmente. |
+| **Pós-condições**  | A categoria da transação foi identificada ou atribuída e está pronta para ser salva. |
+
+---
+
+#### **UC07 - Visualizar Relatórios**
+| Item               | Descrição                                                    |
+|--------------------|--------------------------------------------------------------|
+| **Atores**         | Usuário                                                      |
+| **Pré-condições**  | O usuário deve estar autenticado no sistema e ter registros de transações. |
+| **Fluxo Principal**| 1. O usuário acessa a tela de relatórios. <br> 2. O sistema exibe os relatórios de despesas e receitas, filtrados por período e categoria. <br> 3. O sistema exibe gráficos e totais consolidados. |
+| **Fluxo Alternativo**| 1a. Caso não haja transações registradas para o período selecionado, o sistema exibe uma mensagem informando que não há dados. |
+| **Pós-condições**  | O usuário visualiza os relatórios e gráficos detalhados de suas transações financeiras. |
+
+---
+
+#### **UC08 - Receber Alerta de Meta**
+| Item               | Descrição                                                    |
+|--------------------|--------------------------------------------------------------|
+| **Atores**         | Usuário                                                      |
+| **Pré-condições**  | O usuário deve ter uma meta definida e ter transações registradas. |
+| **Fluxo Principal**| 1. O sistema verifica as transações registradas. <br> 2. O sistema compara as transações com a meta definida. <br> 3. Se o limite da meta for ultrapassado, o sistema envia um alerta ao usuário. |
+| **Fluxo Alternativo**| 1a. Caso não haja transações suficientes para comparar com a meta, o sistema não envia alerta. |
+| **Pós-condições**  | O usuário é notificado sobre o alerta de meta ultrapassada. |
+
+---
+
+#### **UC09 - Editar ou Excluir Transações**
+| Item               | Descrição                                                    |
+|--------------------|--------------------------------------------------------------|
+| **Atores**         | Usuário                                                      |
+| **Pré-condições**  | O usuário deve estar autenticado no sistema e ter transações registradas. |
+| **Fluxo Principal**| 1. O usuário acessa a lista de transações registradas. <br> 2. O usuário escolhe uma transação para editar ou excluir. <br> 3. O sistema permite a edição ou exclusão da transação selecionada. |
+| **Fluxo Alternativo**| 1a. Caso o usuário tente editar uma transação já editada ou com valores inválidos, o sistema exibe uma mensagem de erro. |
+| **Pós-condições**  | A transação foi editada ou excluída, e a lista de transações é atualizada. |
+
 ### 3.3	Diagrama de Estados
 
 ### 3.4	Protótipo
