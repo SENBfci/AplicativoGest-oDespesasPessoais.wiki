@@ -63,6 +63,18 @@ Esse fluxo visa promover **educação financeira, organização e autonomia**, s
 ![BPMN To Be 1](https://github.com/user-attachments/assets/de8ba30d-27ea-4268-b40b-315ee4320e83)
 Imagem 2: Diagrama BPMN “To be”
 
+### 2.2 Diagrama de Classes de Domínio
+
+# 3 Casos de Uso e Requisitos
+
+### 3.1	Diagrama de Casos de Uso
+
+### 3.2	Especificação do Cenário de Caso de Uso
+
+### 3.3	Diagrama de Estados
+
+### 3.4	Protótipo
+
 ### 3.5	Requisitos Funcionais
 
 ID | Requisito Funcional
