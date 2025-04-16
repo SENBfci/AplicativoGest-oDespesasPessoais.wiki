@@ -75,6 +75,39 @@ Imagem 4: Diagrama de Casos de Uso
 
 ### 3.2	Especificação do Cenário de Caso de Uso
 
+#### **UC01 - Cadastrar-se**
+
+Item | Descrição
+-- | --
+Atores | Usuário
+Pré-condições | O usuário ainda não possui uma conta no sistema.
+Fluxo Principal | 1. O usuário acessa a tela de cadastro.                      2. O usuário preenche os campos obrigatórios (nome, e-mail, senha).   3. O sistema valida os dados e cria a conta.   4. O sistema envia um e-mail de confirmação.   5. O sistema redireciona o usuário para a tela de login.
+Fluxo Alternativo | 1a. Caso o e-mail já esteja cadastrado, o sistema exibe mensagem de erro.  1b. Caso a senha seja inválida, o sistema exibe mensagem de erro.
+Pós-condições | O usuário está cadastrado e pronto para fazer login.
+
+--------------------------
+#### **UC02 - Fazer login**
+| Item               | Descrição                                                    |
+|--------------------|--------------------------------------------------------------|
+| **Atores**         | Usuário                                                      |
+| **Pré-condições**  | O usuário já tem uma conta cadastrada no sistema.            |
+| **Fluxo Principal**| 1. O usuário acessa a tela de login.                        <br> 2. O usuário insere seu e-mail e senha.  <br> 3. O sistema valida os dados e autentica o usuário.  <br> 4. O sistema redireciona o usuário para a tela principal. |
+| **Fluxo Alternativo**| 1a. Caso o e-mail ou a senha estejam incorretos, o sistema exibe uma mensagem de erro. |
+| **Pós-condições**  | O usuário está autenticado no sistema e pode acessar os recursos do aplicativo. |
+
+---
+
+#### **UC03 - Registrar Transação**
+| Item               | Descrição                                                    |
+|--------------------|--------------------------------------------------------------|
+| **Atores**         | Usuário                                                      |
+| **Pré-condições**  | O usuário deve estar autenticado no sistema.                 |
+| **Fluxo Principal**| 1. O usuário acessa a tela de registrar transação.           <br> 2. O usuário escolhe o tipo de transação (despesa ou receita).  <br> 3. O usuário insere o valor, a descrição e seleciona a categoria. <br> 4. O sistema salva a transação no banco de dados. |
+| **Fluxo Alternativo**| 1a. Caso o valor inserido seja inválido (negativo ou zero), o sistema exibe uma mensagem de erro. <br> 1b. Caso a categoria não seja selecionada, o sistema exibe uma mensagem de alerta. |
+| **Pós-condições**  | A transação é registrada no sistema e pode ser visualizada pelo usuário. |
+
+---
+
 ### 3.3	Diagrama de Estados
 
 ### 3.4	Protótipo
