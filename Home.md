@@ -70,7 +70,7 @@ Imagem 2: Diagrama BPMN “To be”
 
 ### 3.1	Diagrama de Casos de Uso
 
-![Caso de Uso](https://github.com/user-attachments/assets/19d86d88-7613-4333-8da4-fdb99a4b9a8a)
+![Caso de Uso](https://github.com/user-attachments/assets/415092f9-6f3c-45c3-87fb-f405916801cb)
 
 Imagem 4: Diagrama de Casos de Uso
 
