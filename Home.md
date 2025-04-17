@@ -41,7 +41,7 @@ Existe a necessidade de uma ferramenta acessível, intuitiva e prática, que cen
 
 ### 1.2 Visão Atual do Negócio
 
-![BPMN As Is (1)](https://github.com/user-attachments/assets/535b2961-cf10-4a31-baa7-f1e04ad99f4a)
+![BPMN As Is](https://github.com/user-attachments/assets/5304d60b-be14-48e9-a39f-a6363472e595)
 Imagem 1: Diagrama BPMN “As is”
 
 ## 2. Contexto de Negócio e Processos
@@ -60,7 +60,8 @@ Esse fluxo visa promover **educação financeira, organização e autonomia**, s
 
 ### 2.1 Modelo de Negócio Proposto
 
-![BPMN To Be 1](https://github.com/user-attachments/assets/de8ba30d-27ea-4268-b40b-315ee4320e83)
+![BPMN To Be](https://github.com/user-attachments/assets/f6d5eee2-66a8-400f-b544-a09bbeac7feb)
+
 Imagem 2: Diagrama BPMN “To be”
 
 ### 2.2 Diagrama de Classes de Domínio
