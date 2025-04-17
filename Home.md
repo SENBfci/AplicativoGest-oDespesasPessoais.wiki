@@ -80,7 +80,7 @@ Imagem 4: Diagrama de Casos de Uso
 
 Item | Descrição
 -- | --
-Atores | Usuário
+Atores | Cliente
 Pré-condições | O usuário ainda não possui uma conta no sistema.
 Fluxo Principal | 1. O usuário acessa a tela de cadastro.                      2. O usuário preenche os campos obrigatórios (nome, e-mail, senha).   3. O sistema valida os dados e cria a conta.   4. O sistema envia um e-mail de confirmação.   5. O sistema redireciona o usuário para a tela de login.
 Fluxo Alternativo | 1a. Caso o e-mail já esteja cadastrado, o sistema exibe mensagem de erro.  1b. Caso a senha seja inválida, o sistema exibe mensagem de erro.
@@ -90,7 +90,7 @@ Pós-condições | O usuário está cadastrado e pronto para fazer login.
 #### **UC02 - Fazer login**
 | Item               | Descrição                                                    |
 |--------------------|--------------------------------------------------------------|
-| **Atores**         | Usuário                                                      |
+| **Atores**         | Cliente                                                      |
 | **Pré-condições**  | O usuário já tem uma conta cadastrada no sistema.            |
 | **Fluxo Principal**| 1. O usuário acessa a tela de login.                        <br> 2. O usuário insere seu e-mail e senha.  <br> 3. O sistema valida os dados e autentica o usuário.  <br> 4. O sistema redireciona o usuário para a tela principal. |
 | **Fluxo Alternativo**| 1a. Caso o e-mail ou a senha estejam incorretos, o sistema exibe uma mensagem de erro. |
@@ -101,7 +101,7 @@ Pós-condições | O usuário está cadastrado e pronto para fazer login.
 #### **UC03 - Registrar Transação**
 | Item               | Descrição                                                    |
 |--------------------|--------------------------------------------------------------|
-| **Atores**         | Usuário                                                      |
+| **Atores**         | Cliente                                                      |
 | **Pré-condições**  | O usuário deve estar autenticado no sistema.                 |
 | **Fluxo Principal**| 1. O usuário acessa a tela de registrar transação.           <br> 2. O usuário escolhe o tipo de transação (despesa ou receita).  <br> 3. O usuário insere o valor, a descrição e seleciona a categoria. <br> 4. O sistema salva a transação no banco de dados. |
 | **Fluxo Alternativo**| 1a. Caso o valor inserido seja inválido (negativo ou zero), o sistema exibe uma mensagem de erro. <br> 1b. Caso a categoria não seja selecionada, o sistema exibe uma mensagem de alerta. |
@@ -112,7 +112,7 @@ Pós-condições | O usuário está cadastrado e pronto para fazer login.
 #### **UC04 - Capturar Comprovante**
 | Item               | Descrição                                                    |
 |--------------------|--------------------------------------------------------------|
-| **Atores**         | Usuário                                                      |
+| **Atores**         | Cliente                                                      |
 | **Pré-condições**  | O usuário deve estar autenticado no sistema e ter acesso à tela de registrar transação. |
 | **Fluxo Principal**| 1. O usuário clica no ícone para capturar um comprovante de compra. <br> 2. O sistema abre a câmera do dispositivo para tirar a foto. <br> 3. O usuário tira a foto do comprovante. <br> 4. O sistema exibe uma pré-visualização da imagem capturada. <br> 5. O usuário confirma a foto ou pode tentar novamente. |
 | **Fluxo Alternativo**| 1a. Caso a foto não seja legível ou esteja fora de foco, o sistema solicita ao usuário tentar novamente. |
@@ -145,7 +145,7 @@ Pós-condições | O usuário está cadastrado e pronto para fazer login.
 #### **UC07 - Visualizar Relatórios**
 | Item               | Descrição                                                    |
 |--------------------|--------------------------------------------------------------|
-| **Atores**         | Usuário                                                      |
+| **Atores**         | Cliente                                                      |
 | **Pré-condições**  | O usuário deve estar autenticado no sistema e ter registros de transações. |
 | **Fluxo Principal**| 1. O usuário acessa a tela de relatórios. <br> 2. O sistema exibe os relatórios de despesas e receitas, filtrados por período e categoria. <br> 3. O sistema exibe gráficos e totais consolidados. |
 | **Fluxo Alternativo**| 1a. Caso não haja transações registradas para o período selecionado, o sistema exibe uma mensagem informando que não há dados. |
@@ -156,7 +156,7 @@ Pós-condições | O usuário está cadastrado e pronto para fazer login.
 #### **UC08 - Receber Alerta de Meta**
 | Item               | Descrição                                                    |
 |--------------------|--------------------------------------------------------------|
-| **Atores**         | Usuário                                                      |
+| **Atores**         | Cliente                                                      |
 | **Pré-condições**  | O usuário deve ter uma meta definida e ter transações registradas. |
 | **Fluxo Principal**| 1. O sistema verifica as transações registradas. <br> 2. O sistema compara as transações com a meta definida. <br> 3. Se o limite da meta for ultrapassado, o sistema envia um alerta ao usuário. |
 | **Fluxo Alternativo**| 1a. Caso não haja transações suficientes para comparar com a meta, o sistema não envia alerta. |
@@ -167,7 +167,7 @@ Pós-condições | O usuário está cadastrado e pronto para fazer login.
 #### **UC09 - Editar ou Excluir Transações**
 | Item               | Descrição                                                    |
 |--------------------|--------------------------------------------------------------|
-| **Atores**         | Usuário                                                      |
+| **Atores**         | Cliente                                                      |
 | **Pré-condições**  | O usuário deve estar autenticado no sistema e ter transações registradas. |
 | **Fluxo Principal**| 1. O usuário acessa a lista de transações registradas. <br> 2. O usuário escolhe uma transação para editar ou excluir. <br> 3. O sistema permite a edição ou exclusão da transação selecionada. |
 | **Fluxo Alternativo**| 1a. Caso o usuário tente editar uma transação já editada ou com valores inválidos, o sistema exibe uma mensagem de erro. |
@@ -177,7 +177,7 @@ Pós-condições | O usuário está cadastrado e pronto para fazer login.
 #### **UC10 - Exportar Relatórios**
 | Item               | Descrição                                                    |
 |--------------------|--------------------------------------------------------------|
-| **Atores**         | Usuário                                                      |
+| **Atores**         | Cliente                                                      |
 | **Pré-condições**  | O usuário deve estar autenticado e ter visualizado os relatórios desejados. |
 | **Fluxo Principal**| 1. O usuário acessa a tela de relatórios. <br> 2. O usuário clica em "Exportar". <br> 3. O sistema gera o relatório no formato selecionado (ex: PDF, XLSX). <br> 4. O sistema oferece o arquivo para download ou compartilhamento. |
 | **Fluxo Alternativo**| 1a. Caso ocorra erro na geração do arquivo, o sistema exibe uma mensagem de erro. |
@@ -188,7 +188,7 @@ Pós-condições | O usuário está cadastrado e pronto para fazer login.
 #### **UC11 - Importar Extrato Bancário**
 | Item               | Descrição                                                    |
 |--------------------|--------------------------------------------------------------|
-| **Atores**         | Usuário                                                      |
+| **Atores**         | Cliente                                                      |
 | **Pré-condições**  | O usuário deve estar autenticado no sistema.                 |
 | **Fluxo Principal**| 1. O usuário acessa a opção "Importar extrato". <br> 2. O usuário seleciona um arquivo (ex: OFX, CSV). <br> 3. O sistema lê o conteúdo e exibe os lançamentos detectados. <br> 4. O usuário confirma os dados a serem importados. <br> 5. O sistema registra as transações no banco de dados. |
 | **Fluxo Alternativo**| 1a. Caso o arquivo esteja em formato inválido, o sistema exibe uma mensagem de erro. <br> 1b. Caso os dados não possam ser lidos, o sistema solicita reenvio do arquivo. |
@@ -199,7 +199,7 @@ Pós-condições | O usuário está cadastrado e pronto para fazer login.
 #### **UC12 - Receber Recomendação**
 | Item               | Descrição                                                    |
 |--------------------|--------------------------------------------------------------|
-| **Atores**         | Usuário                                                      |
+| **Atores**         | Cliente                                                      |
 | **Pré-condições**  | O sistema deve ter dados suficientes de gastos do usuário.   |
 | **Fluxo Principal**| 1. O sistema analisa o histórico de transações do usuário. <br> 2. O sistema identifica padrões e oportunidades de economia. <br> 3. O sistema gera recomendações financeiras automáticas (ex: "Você gasta mais que 30% com delivery"). <br> 4. O sistema exibe as recomendações ao usuário na interface. |
 | **Fluxo Alternativo**| 1a. Caso não haja dados suficientes para análise, o sistema exibe uma mensagem informando a indisponibilidade. |
