@@ -203,18 +203,19 @@ RF18 | O sistema deve garantir que cada usuário visualize apenas seus próprios
 
 ### 3.6	Requisitos Não Funcionais
 
-ID | Requisito Não Funcional
--- | --
-RNF01 | O sistema deve estar disponível 24 horas por dia, 7 dias por semana.
-RNF02 | O sistema deve armazenar dados em um banco de dados seguro e com backup periódico.
-RNF03 | O sistema deve responder a qualquer solicitação do usuário em até 2 segundos.
-RNF04 | O sistema deve suportar pelo menos 10.000 usuários simultâneos.
-RNF05 | O sistema deve criptografar senhas dos usuários utilizando algoritmo seguro (ex: bcrypt).
-RNF06 | O sistema deve utilizar autenticação segura (ex: JWT ou OAuth 2.0).
-RNF07 | O sistema deve ser responsivo e funcionar em dispositivos Android e iOS.
-RNF08 | O sistema deve possuir design acessível, com contraste adequado e suporte a leitores de tela.
-RNF09 | O sistema deve ser compatível com navegadores modernos e dispositivos móveis.
-RNF10 | O sistema deve registrar logs de erro e falhas para monitoramento e auditoria.
-RNF11 | O OCR deve ter precisão mínima de 90% na leitura dos comprovantes.
-RNF12 | O sistema deve ter suporte multilíngue, inicialmente em português e inglês.
 
+
+| ID      | Requisito Não Funcional                                                                                   | Classificação                    |
+|---------|------------------------------------------------------------------------------------------------------------|----------------------------------|
+| RNF01   | O sistema deve estar disponível 24 horas por dia, 7 dias por semana.                                       | Confiabilidade/Disponibilidade   |
+| RNF02   | O sistema deve armazenar dados em um banco de dados seguro e com backup periódico.                         | Segurança                        |
+| RNF03   | O sistema deve responder a qualquer solicitação do usuário em até 2 segundos.                              | Desempenho                       |
+| RNF04   | O sistema deve suportar pelo menos 10.000 usuários simultâneos.                                            | Desempenho                       |
+| RNF05   | O sistema deve criptografar senhas dos usuários utilizando algoritmo seguro (ex: bcrypt).                  | Segurança                        |
+| RNF06   | O sistema deve utilizar autenticação segura (ex: JWT ou OAuth 2.0).                                        | Segurança                        |
+| RNF07   | O sistema deve ser responsivo e funcionar em dispositivos Android e iOS.                                   | Portabilidade/Compatibilidade    |
+| RNF08   | O sistema deve possuir design acessível, com contraste adequado e suporte a leitores de tela.              | Usabilidade                      |
+| RNF09   | O sistema deve ser compatível com navegadores modernos e dispositivos móveis.                              | Portabilidade/Compatibilidade    |
+| RNF10   | O sistema deve registrar logs de erro e falhas para monitoramento e auditoria.                             | Manutenibilidade/Auditoria       |
+| RNF11   | O OCR deve ter precisão mínima de 90% na leitura dos comprovantes.                                         | Funcionalidade técnica específica|
+| RNF12   | O sistema deve ter suporte multilíngue, inicialmente em português e inglês.                                | Usabilidade                      
