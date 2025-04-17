@@ -173,6 +173,40 @@ Pós-condições | O usuário está cadastrado e pronto para fazer login.
 | **Fluxo Alternativo**| 1a. Caso o usuário tente editar uma transação já editada ou com valores inválidos, o sistema exibe uma mensagem de erro. |
 | **Pós-condições**  | A transação foi editada ou excluída, e a lista de transações é atualizada. |
 
+---
+#### **UC10 - Exportar Relatórios**
+| Item               | Descrição                                                    |
+|--------------------|--------------------------------------------------------------|
+| **Atores**         | Usuário                                                      |
+| **Pré-condições**  | O usuário deve estar autenticado e ter visualizado os relatórios desejados. |
+| **Fluxo Principal**| 1. O usuário acessa a tela de relatórios. <br> 2. O usuário clica em "Exportar". <br> 3. O sistema gera o relatório no formato selecionado (ex: PDF, XLSX). <br> 4. O sistema oferece o arquivo para download ou compartilhamento. |
+| **Fluxo Alternativo**| 1a. Caso ocorra erro na geração do arquivo, o sistema exibe uma mensagem de erro. |
+| **Pós-condições**  | O usuário possui uma cópia exportada dos relatórios para uso externo. |
+
+---
+
+#### **UC11 - Importar Extrato Bancário**
+| Item               | Descrição                                                    |
+|--------------------|--------------------------------------------------------------|
+| **Atores**         | Usuário                                                      |
+| **Pré-condições**  | O usuário deve estar autenticado no sistema.                 |
+| **Fluxo Principal**| 1. O usuário acessa a opção "Importar extrato". <br> 2. O usuário seleciona um arquivo (ex: OFX, CSV). <br> 3. O sistema lê o conteúdo e exibe os lançamentos detectados. <br> 4. O usuário confirma os dados a serem importados. <br> 5. O sistema registra as transações no banco de dados. |
+| **Fluxo Alternativo**| 1a. Caso o arquivo esteja em formato inválido, o sistema exibe uma mensagem de erro. <br> 1b. Caso os dados não possam ser lidos, o sistema solicita reenvio do arquivo. |
+| **Pós-condições**  | As transações do extrato bancário são integradas ao sistema. |
+
+---
+
+#### **UC12 - Receber Recomendação**
+| Item               | Descrição                                                    |
+|--------------------|--------------------------------------------------------------|
+| **Atores**         | Usuário                                                      |
+| **Pré-condições**  | O sistema deve ter dados suficientes de gastos do usuário.   |
+| **Fluxo Principal**| 1. O sistema analisa o histórico de transações do usuário. <br> 2. O sistema identifica padrões e oportunidades de economia. <br> 3. O sistema gera recomendações financeiras automáticas (ex: "Você gasta mais que 30% com delivery"). <br> 4. O sistema exibe as recomendações ao usuário na interface. |
+| **Fluxo Alternativo**| 1a. Caso não haja dados suficientes para análise, o sistema exibe uma mensagem informando a indisponibilidade. |
+| **Pós-condições**  | O usuário recebe insights financeiros baseados nos seus hábitos. |
+
+---
+
 ### 3.3	Diagrama de Estados
 
 ### 3.4	Protótipo
