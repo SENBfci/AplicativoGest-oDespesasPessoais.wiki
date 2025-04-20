@@ -211,6 +211,8 @@ Pós-condições | O usuário está cadastrado e pronto para fazer login.
 
 ### 3.4	Protótipo
 
+https://youtube.com/shorts/MPrKvls9HjM?si=pZe8ICYcjO_8TXg6
+
 ### 3.5	Requisitos Funcionais
 
 ID | Requisito Funcional
