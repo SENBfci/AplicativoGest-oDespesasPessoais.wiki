@@ -66,6 +66,8 @@ Imagem 2: Diagrama BPMN “To be”
 
 ### 2.2 Diagrama de Classes de Domínio
 
+![image](https://github.com/user-attachments/assets/55868ec3-f68e-47ef-8f86-da55de1130ce)
+
 # 3 Casos de Uso e Requisitos
 
 ### 3.1	Diagrama de Casos de Uso
