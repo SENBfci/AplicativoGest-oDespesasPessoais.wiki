@@ -210,6 +210,7 @@ Pós-condições | O usuário está cadastrado e pronto para fazer login.
 ---
 
 ### 3.3	Diagrama de Estados
+![IMG-20250416-WA0009](https://github.com/user-attachments/assets/f36851a4-cc8d-4d90-b373-218028e4c1d5)
 
 ### 3.4	Protótipo
 
