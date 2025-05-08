@@ -7,7 +7,7 @@
 ### Equipe
 - Gustavo Fugulin Soares da Silva - 10418552  
 - Otto Martins Mota - 10418170  
-- Yuri Milliet da Silva - 10417884  
+- Yuri Milliet da Silva - 10417884   
 
 **São Paulo, 01/2025**
 
