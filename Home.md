@@ -67,7 +67,7 @@ Imagem 2: Diagrama BPMN “To be”
 
 VERSÃO 2
 
-![Caso de Uso drawio](https://github.com/user-attachments/assets/992481dc-dbb0-4b58-bba0-487c68a033e4)
+![Casos de Uso](https://github.com/user-attachments/assets/aeae99de-c0bf-4650-b905-7e8dd04a4d3d)
 
 
 Imagem 4: Diagrama de Casos de Uso
