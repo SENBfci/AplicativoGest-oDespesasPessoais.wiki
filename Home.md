@@ -223,7 +223,10 @@ RF15 | O sistema deve permitir a edição e exclusão de transações existentes
 RF16 | O sistema deve gerar um resumo financeiro mensal (total de receitas, despesas e saldo).
 RF17 | O sistema deve disponibilizar os dados financeiros históricos por mês.
 RF18 | O sistema deve garantir que cada usuário visualize apenas seus próprios dados.
-
+RF19 | O sistema deve permitir integração com instituições financeiras.
+RF20 | O sistema deve analisar padrões de gastos e sugerir melhorias.
+RF21 | O sistema deve permitir registrar quitação de dívidas. 
+RF22 | O sistema deve permitir aplicar valores em contas de investimento. 
 
 ### 3.6	Requisitos Não Funcionais
 
@@ -245,7 +248,179 @@ RF18 | O sistema deve garantir que cada usuário visualize apenas seus próprios
 | RNF12   | O sistema deve ter suporte multilíngue, inicialmente em português e inglês.                                | Usabilidade                      
 
 
+### 3.7	Requisitos específicos para cada caso de uso
 
+#### UC01 – Afiliar-se ao Sistema
+
+**Requisitos Funcionais:**
+
+| ID   | Descrição                                             |
+| ---- | ----------------------------------------------------- |
+| RF01 | O sistema deve permitir o cadastro de novos usuários. |
+
+**Requisitos Não Funcionais:**
+
+| ID    | Descrição                                                        |
+| ----- | ---------------------------------------------------------------- |
+| RNF05 | O sistema deve criptografar senhas dos usuários (ex: bcrypt).    |
+| RNF06 | O sistema deve utilizar autenticação segura (ex: JWT/OAuth 2.0). |
+
+---
+
+#### UC02 – Lançar Despesa
+
+**Requisitos Funcionais:**
+
+| ID   | Descrição                                                          |
+| ---- | ------------------------------------------------------------------ |
+| RF03 | O sistema deve permitir cadastrar transações de despesa.           |
+| RF04 | O sistema deve permitir selecionar a conta associada à transação.  |
+| RF05 | O sistema deve permitir categorizar a transação.                   |
+| RF06 | O sistema deve atualizar automaticamente os saldos das contas.     |
+| RF07 | O sistema deve permitir captura/upload de imagem de comprovante.   |
+| RF08 | O sistema deve extrair dados de comprovantes via OCR.              |
+| RF09 | O sistema deve detectar tipo da transação com base no comprovante. |
+| RF10 | O sistema deve sugerir categoria baseada no comprovante.           |
+
+**Requisitos Não Funcionais:**
+
+| ID    | Descrição                                                        |
+| ----- | ---------------------------------------------------------------- |
+| RNF03 | O sistema deve responder em até 2 segundos.                      |
+| RNF11 | OCR deve ter precisão mínima de 90% na leitura dos comprovantes. |
+
+---
+
+#### UC03 – Lançar Receita
+
+**Requisitos Funcionais:**
+
+| ID   | Descrição                                                         |
+| ---- | ----------------------------------------------------------------- |
+| RF03 | O sistema deve permitir cadastrar transações de receita.          |
+| RF04 | O sistema deve permitir selecionar a conta associada à transação. |
+| RF06 | O sistema deve atualizar automaticamente os saldos das contas.    |
+
+**Requisitos Não Funcionais:**
+
+| ID    | Descrição                                   |
+| ----- | ------------------------------------------- |
+| RNF03 | O sistema deve responder em até 2 segundos. |
+
+---
+
+#### UC04 – Planejar Projeção de Gastos
+
+**Requisitos Funcionais:**
+
+| ID   | Descrição                                                   |
+| ---- | ----------------------------------------------------------- |
+| RF16 | O sistema deve gerar resumo financeiro mensal.              |
+| RF17 | O sistema deve disponibilizar dados financeiros históricos. |
+
+**Requisitos Não Funcionais:**
+
+| ID    | Descrição                                   |
+| ----- | ------------------------------------------- |
+| RNF03 | O sistema deve responder em até 2 segundos. |
+
+---
+
+#### UC05 – Definir Meta de Gasto
+
+**Requisitos Funcionais:**
+
+| ID   | Descrição                                                     |
+| ---- | ------------------------------------------------------------- |
+| RF12 | O sistema deve permitir definir metas de gasto por categoria. |
+
+**Requisitos Não Funcionais:**
+
+| ID    | Descrição                                   |
+| ----- | ------------------------------------------- |
+| RNF03 | O sistema deve responder em até 2 segundos. |
+
+---
+
+#### UC06 – Controlar Cumprimento de Metas
+
+**Requisitos Funcionais:**
+
+| ID   | Descrição                                                     |
+| ---- | ------------------------------------------------------------- |
+| RF13 | O sistema deve comparar transações com metas e gerar alertas. |
+| RF14 | O sistema deve notificar o usuário sobre alertas de metas.    |
+
+**Requisitos Não Funcionais:**
+
+| ID    | Descrição                                   |
+| ----- | ------------------------------------------- |
+| RNF03 | O sistema deve responder em até 2 segundos. |
+
+---
+
+#### UC07 – Sincronizar Transações com Instituições
+
+**Requisitos Funcionais:**
+
+| ID     | Descrição                                                        |
+| ------ | ---------------------------------------------------------------- |
+| RF19\* | O sistema deve permitir integração com instituições financeiras. |
+
+**Requisitos Não Funcionais:**
+
+| ID    | Descrição                                            |
+| ----- | ---------------------------------------------------- |
+| RNF04 | O sistema deve suportar 10.000 usuários simultâneos. |
+| RNF03 | O sistema deve responder em até 2 segundos.          |
+
+---
+
+#### UC08 – Obter Dicas Financeiras Personalizadas
+
+**Requisitos Funcionais:**
+
+| ID     | Descrição                                                      |
+| ------ | -------------------------------------------------------------- |
+| RF20\* | O sistema deve analisar padrões de gastos e sugerir melhorias. |
+
+**Requisitos Não Funcionais:**
+
+| ID    | Descrição                                   |
+| ----- | ------------------------------------------- |
+| RNF03 | O sistema deve responder em até 2 segundos. |
+
+---
+
+#### UC09 – Quitar Parcela de Dívida
+
+**Requisitos Funcionais:**
+
+| ID     | Descrição                                              |
+| ------ | ------------------------------------------------------ |
+| RF21\* | O sistema deve permitir registrar quitação de dívidas. |
+
+**Requisitos Não Funcionais:**
+
+| ID    | Descrição                                   |
+| ----- | ------------------------------------------- |
+| RNF03 | O sistema deve responder em até 2 segundos. |
+
+---
+
+#### UC10 – Investir Recursos em Conta
+
+**Requisitos Funcionais:**
+
+| ID     | Descrição                                                          |
+| ------ | ------------------------------------------------------------------ |
+| RF22\* | O sistema deve permitir aplicar valores em contas de investimento. |
+
+**Requisitos Não Funcionais:**
+
+| ID    | Descrição                                   |
+| ----- | ------------------------------------------- |
+| RNF03 | O sistema deve responder em até 2 segundos. |
 
 ### 4 Modelos de Interação para realização dos casos de uso
 
