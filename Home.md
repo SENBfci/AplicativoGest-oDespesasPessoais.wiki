@@ -58,6 +58,11 @@ O processo principal gira em torno do **registro contínuo de despesas**, com o 
 
 Esse fluxo visa promover **educação financeira, organização e autonomia**, servindo tanto para indivíduos quanto para pequenos núcleos familiares.
 
+---------- VERSÃO 2 DO CONTEXTO DE NEGÓCIO
+O sistema de gestão financeira pessoal tem como objetivo fornecer uma plataforma digital centralizada para que pessoas físicas possam controlar, planejar e projetar sua vida financeira com base em suas receitas, despesas, contas, dívidas, metas e investimentos.
+O sistema permite que cada cliente atue com múltiplos papéis (pagador, recebedor, devedor, investidor, planejador), lidando com transações reais entre contas e entidades externas (pessoas, empresas, instituições financeiras).
+Nesta primeira versão, o sistema de gestão financeira permitirá que os clientes registrem suas transações de forma manual. Isso facilita a entrada de dados, reduz a complexidade técnica e permite validar os principais fluxos de uso.
+
 ### 2.1 Modelo de Negócio Proposto
 
 ![BPMN To Be](https://github.com/user-attachments/assets/f6d5eee2-66a8-400f-b544-a09bbeac7feb)
