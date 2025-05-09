@@ -45,21 +45,6 @@ Existe a necessidade de uma ferramenta acessível, intuitiva e prática, que cen
 Imagem 1: Diagrama BPMN “As is”
 
 ## 2. Contexto de Negócio e Processos
-O controle financeiro pessoal é uma prática essencial para garantir estabilidade econômica, mas ainda é realizado de forma **desestruturada** por grande parte da população. Usuários costumam **anotar despesas em cadernos, planilhas ou simplesmente confiar na memória**, o que dificulta a **organização, análise e planejamento financeiro**.
-
-O aplicativo de controle de despesas surge nesse contexto como uma **solução digital acessível**, voltada a **usuários comuns sem conhecimento técnico em finanças**, que desejam registrar seus gastos diários, organizá-los por categoria, acompanhar saldos, e entender onde e como seu dinheiro está sendo utilizado.
-
-O processo principal gira em torno do **registro contínuo de despesas**, com o suporte de funcionalidades como:
-- Cadastro de categorias (alimentação, transporte, lazer, etc.)
-- Lançamento de gastos e receitas
-- Visualização de gráficos e relatórios mensais
-- Definição de metas e alertas de orçamento
-- Histórico de transações
-
-Esse fluxo visa promover **educação financeira, organização e autonomia**, servindo tanto para indivíduos quanto para pequenos núcleos familiares.
-
----------- VERSÃO 2 DO CONTEXTO DE NEGÓCIO
-
 O sistema de gestão financeira pessoal tem como objetivo fornecer uma plataforma digital centralizada para que pessoas físicas possam controlar, planejar e projetar sua vida financeira com base em suas receitas, despesas, contas, dívidas, metas e investimentos.
 O sistema permite que cada cliente atue com múltiplos papéis (pagador, recebedor, devedor, investidor, planejador), lidando com transações reais entre contas e entidades externas (pessoas, empresas, instituições financeiras).
 Nesta primeira versão, o sistema de gestão financeira permitirá que os clientes registrem suas transações de forma manual. Isso facilita a entrada de dados, reduz a complexidade técnica e permite validar os principais fluxos de uso.
