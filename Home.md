@@ -41,7 +41,8 @@ Existe a necessidade de uma ferramenta acessível, intuitiva e prática, que cen
 
 ### 1.2 Visão Atual do Negócio
 
-![BPMN As Is](https://github.com/user-attachments/assets/5304d60b-be14-48e9-a39f-a6363472e595)
+![BPMN AS IS drawio](https://github.com/user-attachments/assets/4dd08954-98d9-4093-839b-03ddca9705a6)
+
 Imagem 1: Diagrama BPMN “As is”
 
 ## 2. Contexto de Negócio e Processos
@@ -51,7 +52,7 @@ Nesta primeira versão, o sistema de gestão financeira permitirá que os client
 
 ### 2.1 Modelo de Negócio Proposto
 
-![BPMN To Be](https://github.com/user-attachments/assets/f6d5eee2-66a8-400f-b544-a09bbeac7feb)
+![BPMN To BE drawio (1)](https://github.com/user-attachments/assets/6a3a9ba1-6211-4f01-bdab-78bb016b36dd)
 
 Imagem 2: Diagrama BPMN “To be”
 
