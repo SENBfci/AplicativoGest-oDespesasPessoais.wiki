@@ -287,7 +287,10 @@ Caso de uso Consultar Saldo:
 ![image](https://github.com/user-attachments/assets/a7300736-5fa8-49bb-a224-0df516de5379)
 
 
+
 ### 7 Especificação de Táticas e padrões de projeto e arquitetura para decisão de projeto
+
+
 
 # Especificação de Táticas e Padrões de Projeto e Arquitetura
 
