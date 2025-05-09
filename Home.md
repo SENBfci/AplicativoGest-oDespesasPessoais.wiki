@@ -327,7 +327,8 @@ Pós-condições | O usuário está cadastrado e pronto para fazer login.
 ---
 
 ### 3.3	Diagrama de Estados
-![IMG-20250416-WA0009](https://github.com/user-attachments/assets/f36851a4-cc8d-4d90-b373-218028e4c1d5)
+![imagem_2025-05-09_184348931](https://github.com/user-attachments/assets/9b1cc698-fa8b-4fe0-baf3-fcd5556f2cd3)
+
 
 ### 3.4	Protótipo
 
