@@ -205,6 +205,127 @@ Pós-condições | O usuário está cadastrado e pronto para fazer login.
 
 ---
 
+------------------------------------------------------------------------------- VERSÃO 2 -----------------------------------------
+#### **UC01 - Afiliar-se ao Sistema**
+
+| Item              | Descrição                                                                                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Atores            | Cliente                                                                                                                                                                                                                                                        |
+| Pré-condições     | O cliente ainda não possui conta no sistema.                                                                                                                                                                                                                   |
+| Fluxo Principal   | 1. O cliente acessa a opção de afiliação. <br> 2. Preenche os dados obrigatórios (nome, e-mail, senha). <br> 3. O sistema valida os dados e registra o novo cliente. <br> 4. O sistema envia um e-mail de confirmação. <br> 5. O sistema confirma a afiliação. |
+| Fluxo Alternativo | 1a. E-mail já cadastrado → sistema exibe erro. <br> 1b. Senha inválida → sistema exibe erro.                                                                                                                                                                   |
+| Pós-condições     | O cliente está afiliado e pode iniciar sessão no sistema.                                                                                                                                                                                                      |
+
+---
+
+#### **UC02 - Lançar Despesa**
+
+| Item              | Descrição                                                                                                                                                                                                                                                               |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Atores            | Pagador                                                                                                                                                                                                                                                                 |
+| Pré-condições     | Cliente autenticado; conta cadastrada.                                                                                                                                                                                                                                  |
+| Fluxo Principal   | 1. Cliente acessa opção de lançar despesa. <br> 2. Informa valor, data, categoria e descrição. <br> 3. Opcionalmente, associa comprovante via OCR. <br> 4. Sistema processa e detecta categoria automaticamente. <br> 5. Cliente confirma e sistema registra a despesa. |
+| Fluxo Alternativo | 3a. OCR falha → sistema solicita entrada manual. <br> 4a. Categoria não detectada → cliente escolhe manualmente.                                                                                                                                                        |
+| Pós-condições     | Despesa lançada e registrada.                                                                                                                                                                                                                                           |
+
+---
+
+#### **UC03 - Lançar Receita**
+
+| Item              | Descrição                                                                                                                                            |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Atores            | Recebedor                                                                                                                                            |
+| Pré-condições     | Cliente autenticado.                                                                                                                                 |
+| Fluxo Principal   | 1. Cliente acessa opção de lançar receita. <br> 2. Informa valor, data, origem, e tipo (recorrente ou eventual). <br> 3. Sistema registra a receita. |
+| Fluxo Alternativo | 2a. Valor inválido → sistema solicita correção.                                                                                                      |
+| Pós-condições     | Receita registrada na conta especificada.                                                                                                            |
+
+---
+
+#### **UC04 - Planejar Projeção de Gastos**
+
+| Item              | Descrição                                                                                                                                                                                             |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Atores            | Planejador                                                                                                                                                                                            |
+| Pré-condições     | Cliente com histórico de transações.                                                                                                                                                                  |
+| Fluxo Principal   | 1. Cliente acessa a tela de projeção. <br> 2. Seleciona período e categorias. <br> 3. Sistema calcula estimativas com base em dados passados. <br> 4. Cliente ajusta parâmetros conforme necessidade. |
+| Fluxo Alternativo | 3a. Dados insuficientes → sistema notifica.                                                                                                                                                           |
+| Pós-condições     | Projeção de gastos gerada e salva.                                                                                                                                                                    |
+
+---
+
+#### **UC05 - Definir Meta de Gasto**
+
+| Item              | Descrição                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Atores            | Planejador                                                                                                                                   |
+| Pré-condições     | Cliente autenticado.                                                                                                                         |
+| Fluxo Principal   | 1. Cliente acessa a tela de metas. <br> 2. Informa categoria, valor limite e período. <br> 3. Sistema registra a meta e ativa monitoramento. |
+| Fluxo Alternativo | 2a. Valor inválido → sistema notifica.                                                                                                       |
+| Pós-condições     | Meta salva para acompanhamento.                                                                                                              |
+
+---
+
+#### **UC06 - Controlar Cumprimento de Metas** (<<extend>> UC04)
+
+| Item              | Descrição                                                                                         |
+| ----------------- | ------------------------------------------------------------------------------------------------- |
+| Atores            | Planejador                                                                                        |
+| Pré-condições     | Meta definida; transações registradas.                                                            |
+| Fluxo Principal   | 1. Sistema compara transações com metas. <br> 2. Ao ultrapassar limite, sistema alerta o cliente. |
+| Fluxo Alternativo | 1a. Nenhuma meta ativa → processo não executado.                                                  |
+| Pós-condições     | Cliente notificado sobre status da meta.                                                          |
+
+---
+
+#### **UC07 - Sincronizar Transações com Instituições Financeiras**
+
+| Item              | Descrição                                                                                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Atores            | Cliente                                                                                                                                                           |
+| Pré-condições     | Cliente com contas externas vinculadas.                                                                                                                           |
+| Fluxo Principal   | 1. Cliente solicita sincronização. <br> 2. Sistema conecta com API bancária. <br> 3. Transações são recuperadas e mostradas. <br> 4. Cliente confirma importação. |
+| Fluxo Alternativo | 2a. Falha de conexão ou autenticação → sistema exibe erro.                                                                                                        |
+| Pós-condições     | Transações integradas ao sistema.                                                                                                                                 |
+
+---
+
+#### **UC08 - Obter Dicas Financeiras Personalizadas**
+
+| Item              | Descrição                                                                                                                          |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| Atores            | Cliente                                                                                                                            |
+| Pré-condições     | Histórico de transações existente.                                                                                                 |
+| Fluxo Principal   | 1. Sistema analisa comportamento financeiro. <br> 2. Identifica oportunidades de economia. <br> 3. Exibe sugestões personalizadas. |
+| Fluxo Alternativo | 1a. Dados insuficientes → sistema notifica.                                                                                        |
+| Pós-condições     | Cliente recebe sugestões com base no perfil.                                                                                       |
+
+---
+
+#### **UC09 - Quitar Parcela de Dívida**
+
+| Item              | Descrição                                                                                                                        |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Atores            | Devedor                                                                                                                          |
+| Pré-condições     | Dívida registrada no sistema.                                                                                                    |
+| Fluxo Principal   | 1. Cliente acessa lista de dívidas. <br> 2. Seleciona parcela para quitação. <br> 3. Sistema registra quitação e atualiza saldo. |
+| Fluxo Alternativo | 2a. Parcela já quitada → sistema notifica.                                                                                       |
+| Pós-condições     | Parcela registrada como paga.                                                                                                    |
+
+---
+
+#### **UC10 - Investir Recursos em Conta**
+
+| Item              | Descrição                                                                                                                                                           |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Atores            | Investidor                                                                                                                                                          |
+| Pré-condições     | Cliente com saldo disponível.                                                                                                                                       |
+| Fluxo Principal   | 1. Cliente acessa opção de investimento. <br> 2. Escolhe tipo de conta (ex: fundo, poupança). <br> 3. Informa valor e confirma. <br> 4. Sistema registra aplicação. |
+| Fluxo Alternativo | 3a. Saldo insuficiente → sistema notifica.                                                                                                                          |
+| Pós-condições     | Aplicação registrada e conta atualizada.                                                                                                                            |
+
+---
+
 ### 3.3	Diagrama de Estados
 ![IMG-20250416-WA0009](https://github.com/user-attachments/assets/f36851a4-cc8d-4d90-b373-218028e4c1d5)
 
