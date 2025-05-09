@@ -264,3 +264,75 @@ RF18 | O sistema deve garantir que cada usuário visualize apenas seus próprios
 | RNF10   | O sistema deve registrar logs de erro e falhas para monitoramento e auditoria.                             | Manutenibilidade/Auditoria       |
 | RNF11   | O OCR deve ter precisão mínima de 90% na leitura dos comprovantes.                                         | Funcionalidade técnica específica|
 | RNF12   | O sistema deve ter suporte multilíngue, inicialmente em português e inglês.                                | Usabilidade                      
+
+
+
+
+### 4 Modelos de Interação para realização dos casos de uso
+
+Caso de uso Cadastrar Nova Despesa:
+![imagem_2025-05-09_151633418](https://github.com/user-attachments/assets/9d40ab4e-0621-4007-8b87-7bfa10b759e3)
+
+Caso de uso Gerar Relatório de Gastos:
+![imagem_2025-05-09_151701171](https://github.com/user-attachments/assets/ee92143a-466f-4b83-9f9b-02a349623552)
+
+Caso de uso Editar Categoria:
+![imagem_2025-05-09_151712501](https://github.com/user-attachments/assets/be2bf927-77db-4650-b613-c83e6b41559b)
+
+Caso de uso Consultar Saldo:
+![image](https://github.com/user-attachments/assets/a7300736-5fa8-49bb-a224-0df516de5379)
+
+
+### 7 Especificação de Táticas e padrões de projeto e arquitetura para decisão de projeto
+
+# Especificação de Táticas e Padrões de Projeto e Arquitetura
+
+## Padrão de Arquitetura: MVC (Model-View-Controller)
+
+O projeto adota a arquitetura **MVC (Model-View-Controller)** com o objetivo de separar as responsabilidades entre as camadas do sistema, melhorando a manutenção e a escalabilidade da aplicação.
+
+- **Modelo (Model):** Representa as entidades principais do sistema como `Despesa`, `Receita`, `Categoria` e `Usuário`, sendo responsáveis por encapsular os dados e a lógica de negócio.
+- **Visão (View):** Responsável pela interface com o usuário, fornecendo telas para cadastro, listagem e consulta de dados.
+- **Controle (Controller):** Gerencia a interação entre o usuário e o sistema, atuando como intermediário entre a `View` e o `Model`.
+
+---
+
+## Padrões de Projeto
+
+### Repository
+
+Para o acesso e persistência de dados, foi adotado o padrão **Repository**, que encapsula a lógica de acesso a dados e fornece uma interface de alto nível para as classes da camada de serviço.
+
+> Essa tática favorece o desacoplamento entre a lógica de negócio e a persistência, facilitando testes unitários.
+
+### Singleton
+
+A classe de gerenciamento da instância do banco de dados utiliza o padrão **Singleton**, garantindo que apenas uma instância do banco esteja ativa durante a execução da aplicação.
+
+> Isso evita conflitos de acesso simultâneos e economiza recursos do sistema.
+
+---
+
+## Táticas Arquiteturais Adotadas
+
+### Separação de Responsabilidades
+
+Cada classe e componente possui uma única responsabilidade clara e bem definida, seguindo o princípio de **coesão alta**.  
+Controladores cuidam da lógica de orquestração, enquanto os serviços se responsabilizam pela lógica de negócio.
+
+### Reutilização de Código
+
+Funcionalidades genéricas, como:
+- formatação de datas,
+- validação de entrada,
+- operações matemáticas,
+
+são isoladas em classes utilitárias para facilitar a reutilização em diferentes partes do sistema.
+
+### Facilidade de Testes
+
+O uso de interfaces nos repositórios e a separação das camadas possibilitam a aplicação de testes unitários, melhorando a confiabilidade da aplicação.
+
+
+
+
