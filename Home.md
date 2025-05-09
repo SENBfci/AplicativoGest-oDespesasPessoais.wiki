@@ -288,11 +288,7 @@ Caso de uso Consultar Saldo:
 
 
 
-### 7 Especificação de Táticas e padrões de projeto e arquitetura para decisão de projeto
-
-
-
-# Especificação de Táticas e Padrões de Projeto e Arquitetura
+# 7 Especificação de Táticas e Padrões de Projeto e Arquitetura
 
 ## Padrão de Arquitetura: MVC (Model-View-Controller)
 
