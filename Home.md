@@ -420,30 +420,34 @@ RF22 | O sistema deve permitir aplicar valores em contas de investimento.
 | ----- | ------------------------------------------- |
 | RNF03 | O sistema deve responder em até 2 segundos. |
 
-### 4. Modelos de Interação para realização dos casos de uso
+# 4. Modelos de Interação para realização dos casos de uso
 
-Caso de uso Cadastrar Nova Despesa:
+##Caso de uso Cadastrar Nova Despesa:
 
 ![imagem_2025-05-09_151633418](https://github.com/user-attachments/assets/9d40ab4e-0621-4007-8b87-7bfa10b759e3)
 
-Caso de uso Gerar Relatório de Gastos:
+##Caso de uso Gerar Relatório de Gastos:
 
 ![imagem_2025-05-09_151701171](https://github.com/user-attachments/assets/ee92143a-466f-4b83-9f9b-02a349623552)
 
-Caso de uso Editar Categoria:
+##Caso de uso Editar Categoria:
 
 ![imagem_2025-05-09_151712501](https://github.com/user-attachments/assets/be2bf927-77db-4650-b613-c83e6b41559b)
 
-Caso de uso Consultar Saldo:
+##Caso de uso Consultar Saldo:
 
 ![image](https://github.com/user-attachments/assets/a7300736-5fa8-49bb-a224-0df516de5379)
 
+# 5. Diagrama de Classes de Projeto
 
-# 5. Modelo de Implantação
+![Classes de projeto (1)](https://github.com/user-attachments/assets/f9cb21cd-4207-42cc-98fb-c22a3267a7bf)
+
+
+# 6. Modelo de Implantação
 
 ![Diagrama sem nome](https://github.com/user-attachments/assets/483eb26c-0bd1-4aff-9d99-c26573831fb2)
 
-# 6. Especificação de Táticas e Padrões de Projeto e Arquitetura
+# 7. Especificação de Táticas e Padrões de Projeto e Arquitetura
 
 ## Padrão de Arquitetura: MVC (Model-View-Controller)
 
