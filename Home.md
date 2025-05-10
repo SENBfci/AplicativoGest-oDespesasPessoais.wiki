@@ -443,7 +443,7 @@ RF22 | O sistema deve permitir aplicar valores em contas de investimento.
 ![Classes de projeto (1)](https://github.com/user-attachments/assets/f9cb21cd-4207-42cc-98fb-c22a3267a7bf)
 
 
-# 6. Modelo de Implantação
+# 6. Diagrama de Componentes com as interfaces explícitas
 
 ![Diagrama sem nome](https://github.com/user-attachments/assets/483eb26c-0bd1-4aff-9d99-c26573831fb2)
 
