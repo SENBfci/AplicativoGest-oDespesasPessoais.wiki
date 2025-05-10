@@ -439,8 +439,11 @@ Caso de uso Consultar Saldo:
 ![image](https://github.com/user-attachments/assets/a7300736-5fa8-49bb-a224-0df516de5379)
 
 
+# 5. Modelo de Implantação
 
-# 5. Especificação de Táticas e Padrões de Projeto e Arquitetura
+![Diagrama sem nome](https://github.com/user-attachments/assets/483eb26c-0bd1-4aff-9d99-c26573831fb2)
+
+# 6. Especificação de Táticas e Padrões de Projeto e Arquitetura
 
 ## Padrão de Arquitetura: MVC (Model-View-Controller)
 
@@ -487,9 +490,3 @@ são isoladas em classes utilitárias para facilitar a reutilização em diferen
 ### Facilidade de Testes
 
 O uso de interfaces nos repositórios e a separação das camadas possibilitam a aplicação de testes unitários, melhorando a confiabilidade da aplicação.
-
-# 6. Modelo de Implantação
-
-![Diagrama sem nome](https://github.com/user-attachments/assets/483eb26c-0bd1-4aff-9d99-c26573831fb2)
-
-
