@@ -419,7 +419,7 @@ RF22 | O sistema deve permitir aplicar valores em contas de investimento.
 | ----- | ------------------------------------------- |
 | RNF03 | O sistema deve responder em até 2 segundos. |
 
-### 4 Modelos de Interação para realização dos casos de uso
+### 4. Modelos de Interação para realização dos casos de uso
 
 Caso de uso Cadastrar Nova Despesa:
 
@@ -439,7 +439,7 @@ Caso de uso Consultar Saldo:
 
 
 
-# 7 Especificação de Táticas e Padrões de Projeto e Arquitetura
+# 5. Especificação de Táticas e Padrões de Projeto e Arquitetura
 
 ## Padrão de Arquitetura: MVC (Model-View-Controller)
 
@@ -487,6 +487,8 @@ são isoladas em classes utilitárias para facilitar a reutilização em diferen
 
 O uso de interfaces nos repositórios e a separação das camadas possibilitam a aplicação de testes unitários, melhorando a confiabilidade da aplicação.
 
+# 6. Modelo de Implantação
 
+![Diagrama sem nome](https://github.com/user-attachments/assets/483eb26c-0bd1-4aff-9d99-c26573831fb2)
 
 
