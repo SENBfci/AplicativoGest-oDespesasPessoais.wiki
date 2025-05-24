@@ -422,21 +422,21 @@ RF22 | O sistema deve permitir aplicar valores em contas de investimento.
 
 # 4. Modelos de Interação para realização dos casos de uso
 
-## Caso de uso Cadastrar Nova Despesa:
+## Caso de uso Cadastrar Transação (Receita/Despesa):
 
-![imagem_2025-05-09_151633418](https://github.com/user-attachments/assets/9d40ab4e-0621-4007-8b87-7bfa10b759e3)
+![image](https://github.com/user-attachments/assets/642d6e60-f091-46ae-a165-a47bf3537327)
 
-## Caso de uso Gerar Relatório de Gastos:
+## Caso de uso Gerar Relatório por Período:
 
-![imagem_2025-05-09_151701171](https://github.com/user-attachments/assets/ee92143a-466f-4b83-9f9b-02a349623552)
+![image](https://github.com/user-attachments/assets/341d7763-eee7-4d80-a375-1e868a71af73)
 
-## Caso de uso Editar Categoria:
+## Caso de uso Fazer Login:
 
-![imagem_2025-05-09_151712501](https://github.com/user-attachments/assets/be2bf927-77db-4650-b613-c83e6b41559b)
+![image](https://github.com/user-attachments/assets/c69be82c-dfb7-4fa6-a05d-86f411ac29b6)
 
 ## Caso de uso Consultar Saldo:
 
-![image](https://github.com/user-attachments/assets/a7300736-5fa8-49bb-a224-0df516de5379)
+![image](https://github.com/user-attachments/assets/47ec646b-59f9-4f13-b975-aecac1647948)
 
 # 5. Diagrama de Classes de Projeto
 
