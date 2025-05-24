@@ -420,21 +420,21 @@ RF22 | O sistema deve permitir aplicar valores em contas de investimento.
 | ----- | ------------------------------------------- |
 | RNF03 | O sistema deve responder em até 2 segundos. |
 
-# 4. Modelos de Interação para realização dos casos de uso
+# 4. Modelos de Interação para realização dos casos de uso (Diagramas de Sequência)
 
-## Caso de uso Cadastrar Transação (Receita/Despesa):
+## Caso Cadastrar Transação (Receita/Despesa):
 
 ![image](https://github.com/user-attachments/assets/642d6e60-f091-46ae-a165-a47bf3537327)
 
-## Caso de uso Gerar Relatório por Período:
+## Caso Gerar Relatório por Período:
 
 ![image](https://github.com/user-attachments/assets/341d7763-eee7-4d80-a375-1e868a71af73)
 
-## Caso de uso Fazer Login:
+## Caso Fazer Login:
 
 ![image](https://github.com/user-attachments/assets/c69be82c-dfb7-4fa6-a05d-86f411ac29b6)
 
-## Caso de uso Consultar Saldo:
+## Caso Consultar Saldo:
 
 ![image](https://github.com/user-attachments/assets/47ec646b-59f9-4f13-b975-aecac1647948)
 
