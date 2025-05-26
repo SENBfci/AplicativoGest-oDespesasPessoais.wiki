@@ -495,6 +495,66 @@ são isoladas em classes utilitárias para facilitar a reutilização em diferen
 
 O uso de interfaces nos repositórios e a separação das camadas possibilitam a aplicação de testes unitários, melhorando a confiabilidade da aplicação.
 
+# **POSSÍVEL VERSÃO 2.O DA ESPECIFICAÇÃO DE TÁTICAS E PADRÕES ARQUITETURAIS E DE PROJETO
+# 7. Especificação de Táticas e Padrões Arquiteturais e de Projeto
+
+---
+
+###  Padrões Arquiteturais Aplicados 
+
+| Padrão                                     | Objetivo                                                | Aplicação no Projeto                                                                            |
+| ------------------------------------------ | ------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| **Arquitetura em Camadas**                 | Separação de responsabilidades                          | 4 camadas: Apresentação (Mobile + API Gateway), Serviço, Persistência e Integração Externa      |
+| **Arquitetura Orientada a Serviços (SOA)** | Modularidade, reuso e escalabilidade                    | Serviços como: TransacaoService, MetaService, OCRService, RelatorioService                      |
+| **API Gateway Pattern**                    | Centraliza e orquestra as chamadas da aplicação cliente | API Gateway atua como fachada única de entrada                                                  |
+| **Repository Pattern**                     | Abstração da camada de persistência                     | Implementado em ContaRepository, TransacaoRepository, MetaRepository, etc.                      |
+| **Microkernel/Plugin-based**               | Extensibilidade do sistema                              | Permite que componentes como OCRService e OpenFinanceIntegration sejam plugáveis e desacoplados |
+
+---
+
+###  Padrões de Projeto (Design Patterns) 
+
+| Padrão                        | Aplicação                                                                                                       |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| **Facade**                    | API Gateway simplifica o acesso às funcionalidades dos serviços internos                                        |
+| **Factory Method**            | Criação de objetos complexos, como transações a partir de dados de OCR ou OpenFinance                           |
+| **Observer**                  | AlertaService notifica quando uma meta é ultrapassada                                                           |
+| **Adapter**                   | OpenFinanceIntegration e OCRService se adaptam a APIs externas heterogêneas                                     |
+| **Strategy**                  | Detecção de categoria (OCR, manual, heurísticas) pode ser alternada dinamicamente                               |
+| **Singleton**                 | API Gateway e alguns serviços críticos para garantir instância única                                            |
+| **Dependency Injection (DI)** | Utilizado nos serviços e controllers para desacoplamento das dependências dos repositórios e de outros serviços |
+
+---
+
+###  Táticas Arquiteturais 
+
+| Atributo de Qualidade | Tática Aplicada                                                           | Onde no Projeto                                                               |
+| --------------------- | ------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| **Manutenibilidade**  | - Modularização<br>- Alto coesão e baixo acoplamento                      | Divisão em componentes de serviço e repositórios                              |
+| **Desempenho**        | - API Gateway para orquestração<br>- Banco otimizado via repositories     | API Gateway e camada de persistência eficiente                                |
+| **Escalabilidade**    | - Serviços independentes escaláveis                                       | Cada serviço pode ser escalado horizontalmente                                |
+| **Segurança**         | - Controle de acesso via API Gateway<br>- Criptografia de dados sensíveis | Implementação de autenticação, criptografia de senhas e comunicação segura    |
+| **Testabilidade**     | - Uso de interfaces (lollipop)<br>- Mock de dependências                  | Todos os serviços e repositórios são injetáveis via DI e facilmente testáveis |
+| **Extensibilidade**   | - Microkernel                                                             | Componentes externos como OCRService e OpenFinance são plugáveis              |
+
+---
+
+##  Resumo Visual da Arquitetura
+
+*  **Camada de Apresentação:** 
+  MobileApp + API Gateway (**Facade**, **Singleton**)
+
+*  **Camada de Serviço:** 
+  OCRService (**Adapter**, **Strategy**)
+  MetaService (**Observer**, **Service Layer**)
+  TransacaoService (**Factory**, **Service Layer**)
+  RelatorioService (**Service Layer**)
+
+*  **Camada de Persistência:** 
+  Repositorios (**Repository Pattern**, **DAO**)
+
+*  **Camada de Integração:** 
+  OpenFinanceIntegration (**Adapter**, **Plugin/Microkernel**)
 
 # Plano de testes
 De acordo com **Sommerville (2016)** e **Pressman (2021)**, a estratégia de teste baseada em casos de uso é classificada como um **teste funcional (caixa-preta)**.
