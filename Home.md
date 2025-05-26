@@ -494,3 +494,78 @@ são isoladas em classes utilitárias para facilitar a reutilização em diferen
 ### Facilidade de Testes
 
 O uso de interfaces nos repositórios e a separação das camadas possibilitam a aplicação de testes unitários, melhorando a confiabilidade da aplicação.
+
+
+# Plano de testes
+De acordo com **Sommerville (2016)** e **Pressman (2021)**, a estratégia de teste baseada em casos de uso é classificada como um **teste funcional (caixa-preta)**.
+
+#### Técnica aplicada:
+
+* **Geração de Casos de Teste a partir dos Fluxos de Caso de Uso.**
+
+  * Verifica as funcionalidades esperadas do sistema do ponto de vista do usuário.
+  * Derivado dos **fluxos principais e alternativos** do caso de uso.
+
+#### Objetivo:
+
+* Garantir que a funcionalidade "Lançar Despesa" executa corretamente:
+
+  * Entrada de dados
+  * Validações
+  * Interações com OCR e categorização
+  * Persistência correta da transação
+
+---
+
+#### 2. Cenário base: Caso de Uso "Lançar Despesa"
+
+###### Descrição resumida do fluxo principal:
+
+1. O usuário seleciona “Lançar Despesa” no app.
+2. Informa dados (valor, descrição, conta, data, comprovante).
+3. Sistema executa OCR (se houver comprovante).
+4. Sistema sugere uma categoria automaticamente.
+5. Usuário confirma ou edita dados.
+6. Sistema salva a despesa vinculada à conta e categoria.
+
+###### Fluxos alternativos:
+
+* Dados incompletos (ex.: falta de valor ou categoria)
+* Erro na leitura OCR
+* Categoria não identificada automaticamente
+
+---
+
+#### 3. Especificação dos Casos de Teste
+
+| ID   | Descrição                   | Entrada                                                                    | Resultado Esperado                                   | Fluxo        |
+| ---- | --------------------------- | -------------------------------------------------------------------------- | ---------------------------------------------------- | ------------ |
+| CT01 | Lançamento completo manual  | Valor, descrição, categoria, data, conta                                   | Despesa registrada com sucesso                       | Principal    |
+| CT02 | Lançamento com OCR          | Foto de comprovante                                                        | OCR lê valor, data e sugere categoria, despesa salva | Principal    |
+| CT03 | OCR falha                   | Foto ilegível                                                              | Sistema solicita dados manualmente                   | Alternativo  |
+| CT04 | Categoria não detectada     | Dados + comprovante genérico                                               | Usuário seleciona manualmente categoria              | Alternativo  |
+| CT05 | Valor ausente               | Dados sem valor                                                            | Exibir mensagem “Valor é obrigatório”                | Exceção      |
+| CT06 | Conta não selecionada       | Dados sem conta                                                            | Exibir mensagem “Selecione uma conta”                | Exceção      |
+| CT07 | Despesa com data inválida   | Data futura (ex.: 2100)                                                    | Exibir alerta “Data inválida”                        | Exceção      |
+| CT08 | Confirmação e edição        | Dados preenchidos, usuário altera categoria antes de confirmar             | Sistema salva com dados alterados                    | Principal    |
+| CT09 | Verificar saldo             | Após salvar despesa, verificar se saldo da conta foi reduzido corretamente | Saldo atualizado                                     | Pós-condição |
+| CT10 | Verificar geração de alerta | Despesa faz meta ser ultrapassada                                          | Sistema gera alerta de “Meta de gasto excedida”      | Extensão     |
+
+---
+
+#### 4. Plano de Execução
+
+| Etapa | Atividade                                   | Ferramenta/Meio                        |
+| ----- | ------------------------------------------- | -------------------------------------- |
+| 1     | Configurar ambiente de testes               | Ambiente homologação/app               |
+| 2     | Criar dados de entrada (contas, categorias) | Base de dados teste                    |
+| 3     | Executar cada caso de teste                 | Manual no app ou automatizado          |
+| 4     | Registrar resultado (Aprovado/Falhou)       | Planilha ou ferramenta (ex.: TestLink) |
+| 5     | Reportar falhas                             | Jira, Azure DevOps, etc.               |
+
+---
+
+#### 5. Cobertura de Testes garantida
+
+* Todos os caminhos dos fluxos principais, alternativos e de exceção foram convertidos em **casos de teste explícitos**, como recomendado em **Craig & Jaskiel (2002)**.
+* Validação de entrada, fluxo funcional e persistência.
