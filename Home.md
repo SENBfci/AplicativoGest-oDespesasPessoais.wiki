@@ -560,8 +560,12 @@ O uso de interfaces nos repositórios e a separação das camadas possibilitam a
 
 *  **Camada de Integração:** 
   OpenFinanceIntegration (**Adapter**, **Plugin/Microkernel**)
+# 8. Diagrama de Pacotes
 
-# Plano de testes
+![Diagrama de Pacotes](https://github.com/user-attachments/assets/334a053d-e4fe-4d65-98d5-0e6d8b23a30a)
+
+
+# 9. Plano de testes
 De acordo com **Sommerville (2016)** e **Pressman (2021)**, a estratégia de teste baseada em casos de uso é classificada como um **teste funcional (caixa-preta)**.
 
 #### Técnica aplicada:
