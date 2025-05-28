@@ -426,6 +426,10 @@ RF22 | O sistema deve permitir aplicar valores em contas de investimento.
 
 ![image](https://github.com/user-attachments/assets/b84ff1fa-1b98-4fe8-8664-d8b02b8226bc)
 
+## Caso Fazer Login
+
+![image](https://github.com/user-attachments/assets/a037711e-f91f-47c2-92c9-e6664360401b)
+
 ## Caso Cadastrar Receita:
 
 ![image](https://github.com/user-attachments/assets/319e5cbe-79e5-4d19-bc5e-b7a150d1246a)
@@ -437,10 +441,6 @@ RF22 | O sistema deve permitir aplicar valores em contas de investimento.
 ## Caso Planejar Projeção de Gastos
 
 ![image](https://github.com/user-attachments/assets/d3383027-ef32-45a8-9367-0142d8a54b96)
-
-## Caso Fazer Login
-
-![image](https://github.com/user-attachments/assets/a037711e-f91f-47c2-92c9-e6664360401b)
 
 
 # 5. Diagrama de Classes de Projeto
