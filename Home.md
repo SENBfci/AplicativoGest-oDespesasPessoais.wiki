@@ -581,7 +581,7 @@ De acordo com **Sommerville (2016)** e **Pressman (2021)**, a estratégia de tes
 * **Geração de Casos de Teste a partir dos Fluxos de Caso de Uso.**
 
   * Verifica as funcionalidades esperadas do sistema do ponto de vista do usuário.
-  * Derivado dos **fluxos principais e alternativos** do caso de uso.
+  * Derivado dos fluxos principais e alternativos do caso de uso.
 
 #### Objetivo:
 
