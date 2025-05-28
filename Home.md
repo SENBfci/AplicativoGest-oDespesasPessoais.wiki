@@ -563,7 +563,7 @@ O uso de interfaces nos repositórios e a separação das camadas possibilitam a
 
 # 8. Diagrama de Pacotes
 
-![Diagrama de Pacotes](https://github.com/user-attachments/assets/334a053d-e4fe-4d65-98d5-0e6d8b23a30a)
+![Diagrama de Pacotes](https://github.com/user-attachments/assets/81fc05a4-3ce1-4e64-8e09-4c62b632d366)
 
 
 # 9. Plano de testes
