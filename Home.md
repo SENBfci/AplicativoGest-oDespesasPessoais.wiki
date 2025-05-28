@@ -548,7 +548,7 @@ O uso de interfaces nos repositórios e a separação das camadas possibilitam a
 
 ---
 
-## 🗂 Estrutura em Camadas
+## Estrutura em Camadas
 
 ```text
 1. Apresentação
@@ -566,7 +566,7 @@ O uso de interfaces nos repositórios e a separação das camadas possibilitam a
    
 5. Infraestrutura
    └── Serviços de suporte: GerenciadorSessao, ValidadorService, AuditoriaService
-
+```
 
 # 8. Diagrama de Pacotes
 
