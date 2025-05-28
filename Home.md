@@ -450,7 +450,7 @@ RF22 | O sistema deve permitir aplicar valores em contas de investimento.
 
 # 6. Diagrama de Componentes com as interfaces explícitas
 
-![Diagrama sem nome](https://github.com/user-attachments/assets/483eb26c-0bd1-4aff-9d99-c26573831fb2)
+![Diagrama de Componentes](https://github.com/user-attachments/assets/02b4ad33-fe03-4bad-beeb-6876e517601f)
 
 # 7. Especificação de Táticas e Padrões de Projeto e Arquitetura
 
