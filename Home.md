@@ -560,6 +560,7 @@ O uso de interfaces nos repositórios e a separação das camadas possibilitam a
 
 *  **Camada de Integração:** 
   OpenFinanceIntegration (**Adapter**, **Plugin/Microkernel**)
+
 # 8. Diagrama de Pacotes
 
 ![Diagrama de Pacotes](https://github.com/user-attachments/assets/334a053d-e4fe-4d65-98d5-0e6d8b23a30a)
