@@ -422,21 +422,26 @@ RF22 | O sistema deve permitir aplicar valores em contas de investimento.
 
 # 4. Modelos de Interação para realização dos casos de uso (Diagramas de Sequência)
 
-## Caso Cadastrar Transação (Receita/Despesa):
+## Caso Afiliar-se ao sistema:
 
-![image](https://github.com/user-attachments/assets/642d6e60-f091-46ae-a165-a47bf3537327)
+![image](https://github.com/user-attachments/assets/b84ff1fa-1b98-4fe8-8664-d8b02b8226bc)
 
-## Caso Gerar Relatório por Período:
+## Caso Cadastrar Receita:
 
-![image](https://github.com/user-attachments/assets/341d7763-eee7-4d80-a375-1e868a71af73)
+![image](https://github.com/user-attachments/assets/319e5cbe-79e5-4d19-bc5e-b7a150d1246a)
 
-## Caso Fazer Login:
+## Caso Cadastrar Despesa:
 
-![image](https://github.com/user-attachments/assets/c69be82c-dfb7-4fa6-a05d-86f411ac29b6)
+![image](https://github.com/user-attachments/assets/5a4e8a04-d29b-4f59-8929-8b8d3f7e076f)
 
-## Caso Consultar Saldo:
+## Caso Planejar Projeção de Gastos
 
-![image](https://github.com/user-attachments/assets/47ec646b-59f9-4f13-b975-aecac1647948)
+![image](https://github.com/user-attachments/assets/d3383027-ef32-45a8-9367-0142d8a54b96)
+
+## Caso Fazer Login
+
+![image](https://github.com/user-attachments/assets/a037711e-f91f-47c2-92c9-e6664360401b)
+
 
 # 5. Diagrama de Classes de Projeto
 
