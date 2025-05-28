@@ -505,61 +505,68 @@ O uso de interfaces nos repositórios e a separação das camadas possibilitam a
 
 ---
 
-###  Padrões Arquiteturais Aplicados 
+## Arquiteturas Aplicadas
 
-| Padrão                                     | Objetivo                                                | Aplicação no Projeto                                                                            |
-| ------------------------------------------ | ------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| **Arquitetura em Camadas**                 | Separação de responsabilidades                          | 4 camadas: Apresentação (Mobile + API Gateway), Serviço, Persistência e Integração Externa      |
-| **Arquitetura Orientada a Serviços (SOA)** | Modularidade, reuso e escalabilidade                    | Serviços como: TransacaoService, MetaService, OCRService, RelatorioService                      |
-| **API Gateway Pattern**                    | Centraliza e orquestra as chamadas da aplicação cliente | API Gateway atua como fachada única de entrada                                                  |
-| **Repository Pattern**                     | Abstração da camada de persistência                     | Implementado em ContaRepository, TransacaoRepository, MetaRepository, etc.                      |
-| **Microkernel/Plugin-based**               | Extensibilidade do sistema                              | Permite que componentes como OCRService e OpenFinanceIntegration sejam plugáveis e desacoplados |
-
----
-
-###  Padrões de Projeto (Design Patterns) 
-
-| Padrão                        | Aplicação                                                                                                       |
-| ----------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| **Facade**                    | API Gateway simplifica o acesso às funcionalidades dos serviços internos                                        |
-| **Factory Method**            | Criação de objetos complexos, como transações a partir de dados de OCR ou OpenFinance                           |
-| **Observer**                  | AlertaService notifica quando uma meta é ultrapassada                                                           |
-| **Adapter**                   | OpenFinanceIntegration e OCRService se adaptam a APIs externas heterogêneas                                     |
-| **Strategy**                  | Detecção de categoria (OCR, manual, heurísticas) pode ser alternada dinamicamente                               |
-| **Singleton**                 | API Gateway e alguns serviços críticos para garantir instância única                                            |
-| **Dependency Injection (DI)** | Utilizado nos serviços e controllers para desacoplamento das dependências dos repositórios e de outros serviços |
+| Arquitetura                          | Objetivo                                                       | Aplicação no Projeto                                                                 |
+|-------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| **Arquitetura em Camadas**          | Separação de responsabilidades por níveis                      | Apresentação → Aplicação (Controllers) → Serviços → Persistência → Infraestrutura     |
+| **SOA (Service-Oriented Architecture)** | Modularização e reuso através de serviços especializados        | `UsuarioService`, `DespesaService`, `ReceitaService`, `PlanejamentoService`, etc.     |
+| **API Gateway Pattern**             | Orquestração de chamadas entre UI e serviços internos          | `APIGateway` atua como fachada única e desacoplada entre o `MobileApp` e os serviços  |
+| **Ports and Adapters (Hexagonal)**  | Isolamento de regras de negócio de interfaces externas          | Serviços não conhecem frameworks nem UI; comunicação ocorre via interfaces             |
+| **Microkernel (Plug-in)**           | Extensão futura via serviços desacoplados                      | Permite adicionar novas funcionalidades como `OCRService` ou `ExportadorPDFService`   |
 
 ---
 
-###  Táticas Arquiteturais 
+## Padrões de Projeto Utilizados
 
-| Atributo de Qualidade | Tática Aplicada                                                           | Onde no Projeto                                                               |
-| --------------------- | ------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| **Manutenibilidade**  | - Modularização<br>- Alto coesão e baixo acoplamento                      | Divisão em componentes de serviço e repositórios                              |
-| **Desempenho**        | - API Gateway para orquestração<br>- Banco otimizado via repositories     | API Gateway e camada de persistência eficiente                                |
-| **Escalabilidade**    | - Serviços independentes escaláveis                                       | Cada serviço pode ser escalado horizontalmente                                |
-| **Segurança**         | - Controle de acesso via API Gateway<br>- Criptografia de dados sensíveis | Implementação de autenticação, criptografia de senhas e comunicação segura    |
-| **Testabilidade**     | - Uso de interfaces (lollipop)<br>- Mock de dependências                  | Todos os serviços e repositórios são injetáveis via DI e facilmente testáveis |
-| **Extensibilidade**   | - Microkernel                                                             | Componentes externos como OCRService e OpenFinance são plugáveis              |
+| Padrão                        | Descrição                                                                                  | Aplicação Concreta                                                                  |
+|-------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| **Facade**                    | Interface simplificada para subsistemas complexos                                          | `APIGateway` concentra e direciona requisições para os controllers internos         |
+| **Repository**                | Abstrai persistência e banco de dados                                                      | `RepositorioUsuario`, `RepositorioFinanceiro`                                       |
+| **Service Layer**             | Encapsula regras de negócio em uma interface coesa                                         | Todos os serviços como `DespesaService`, `LoginService`, etc.                       |
+| **Singleton**                 | Garante instância única                                                                    | `GerenciadorSessao`, `AuditoriaService`, `ValidadorService`                         |
+| **Observer**                  | Notificação entre componentes                                                              | `NotificacaoService` envia alertas após eventos como cadastro e login               |
+| **Adapter**                   | Integra APIs externas                                                                      | Ex: integração futura com OpenFinance, OCR e serviços de terceiros                  |
+| **Strategy**                  | Múltiplas formas de executar uma ação com intercambiabilidade                             | `ClassificadorService` pode alternar lógica de categorização de despesas            |
+| **Factory Method**            | Criação flexível e encapsulada de objetos complexos                                       | Criação de `TransacaoFinanceira` a partir de DTOs recebidos                         |
+| **Dependency Injection (DI)** | Promove inversão de controle e facilita testes                                             | Services recebem repositórios e utilitários via interfaces                          |
 
 ---
 
-##  Resumo Visual da Arquitetura
+## Táticas Arquiteturais Adotadas
 
-*  **Camada de Apresentação:** 
-  MobileApp + API Gateway (**Facade**, **Singleton**)
+| Atributo de Qualidade | Tática                                                         | Aplicação Específica                                                                 |
+|-----------------------|----------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| **Manutenibilidade**  | Separação em camadas, SRP, modularização por domínio           | Cada serviço representa uma funcionalidade de negócio isolada                        |
+| **Escalabilidade**    | Serviços desacoplados e independentes                          | Serviços como `ReceitaService`, `DespesaService` são autônomos e escaláveis          |
+| **Desempenho**        | API Gateway + lógica otimizada                                 | Evita chamadas diretas da apresentação para vários domínios                          |
+| **Testabilidade**     | Interfaces, DI e mocking                                       | Todos os repositórios e serviços podem ser substituídos por mocks                    |
+| **Segurança**         | Autenticação centralizada, tokens, sessão única                | `LoginService`, `GerenciadorSessao` controlam segurança e sessão                     |
+| **Reusabilidade**     | Serviços utilitários genéricos                                 | `ValidadorService`, `AuditoriaService`, `NotificacaoService`                         |
+| **Extensibilidade**   | Plugins e serviços plugáveis                                   | Adição futura de novos serviços como `ExportadorExcelService` sem impacto direto     |
+| **Coesão Alta**       | Cada módulo trata uma única responsabilidade                   | `PlanejamentoService` trata exclusivamente projeção de gastos                        |
 
-*  **Camada de Serviço:** 
-  OCRService (**Adapter**, **Strategy**)
-  MetaService (**Observer**, **Service Layer**)
-  TransacaoService (**Factory**, **Service Layer**)
-  RelatorioService (**Service Layer**)
+---
 
-*  **Camada de Persistência:** 
-  Repositorios (**Repository Pattern**, **DAO**)
+## 🗂 Estrutura em Camadas
 
-*  **Camada de Integração:** 
-  OpenFinanceIntegration (**Adapter**, **Plugin/Microkernel**)
+```text
+1. Apresentação
+   └── MobileApp
+   └── APIGateway (Facade)
+   
+2. Aplicação
+   └── Controladores: UsuarioController, ReceitaController, etc.
+   
+3. Serviço (Domínio)
+   └── Services: UsuarioService, ReceitaService, PlanejamentoService
+   
+4. Persistência
+   └── Repositorios: RepositorioUsuario, RepositorioFinanceiro
+   
+5. Infraestrutura
+   └── Serviços de suporte: GerenciadorSessao, ValidadorService, AuditoriaService
+
 
 # 8. Diagrama de Pacotes
 
