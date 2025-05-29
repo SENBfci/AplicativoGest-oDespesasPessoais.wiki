@@ -542,18 +542,18 @@ RF22 | O sistema deve permitir aplicar valores em contas de investimento.
 
 ### Casos de Teste Derivados
 
-| ID     | Descrição do Caso de Teste     | Entrada                                     | Resultado Esperado                                      | Fluxo        |
-| ------ | ------------------------------ | ------------------------------------------- | ------------------------------------------------------- | ------------ |
-| CT-D01 | Lançamento manual completo     | Valor, data, categoria, descrição           | Despesa registrada com sucesso                          | Principal    |
-| CT-D02 | Lançamento com comprovante     | Foto de comprovante                         | OCR extrai dados e sugere categoria                     | Principal    |
-| CT-D03 | OCR falha                      | Foto ilegível                               | Sistema solicita entrada manual                         | Alternativo  |
-| CT-D04 | Categoria não detectada        | Comprovante genérico                        | Usuário seleciona manualmente a categoria               | Alternativo  |
-| CT-D05 | Dados ausentes                 | Valor ou categoria ausente                  | Exibe mensagem de erro “campo obrigatório”              | Exceção      |
-| CT-D06 | Valor inválido                 | Valor negativo ou zero                      | Exibe mensagem “valor inválido”                         | Exceção      |
-| CT-D07 | Data inválida                  | Data futura além de X anos                  | Exibe alerta “data inválida”                            | Exceção      |
-| CT-D08 | Edição antes de confirmar      | Edita dados antes de salvar                 | Sistema registra com dados alterados                    | Principal    |
-| CT-D09 | Verificar persistência e saldo | Despesa salva                               | Despesa associada à conta e saldo reduzido corretamente | Pós-condição |
-| CT-D10 | Excedeu meta                   | Valor da despesa ultrapassa limite definido | Alerta de “meta de gasto excedida”                      | Extensão     |
+| ID   | Descrição                     | Entrada                                | Resultado Esperado                | Fluxo       | Prioridade | Tipo (BVT) |
+| ---- | ----------------------------- | -------------------------------------- | --------------------------------- | ----------- | ---------- | ---------- |
+| CT01 | Lançamento completo manual    | valor, descrição, categoria, conta     | Despesa registrada                | Principal   | Alta       | ✔️         |
+| CT02 | Lançamento com OCR            | Foto de comprovante                    | Categoria sugerida, despesa salva | Principal   | Alta       | ✔️         |
+| CT03 | OCR falha                     | Foto ilegível                          | Sistema solicita entrada manual   | Alternativo | Média      |            |
+| CT04 | Categoria não detectada       | Comprovante genérico                   | Cliente seleciona manualmente     | Alternativo | Média      |            |
+| CT05 | Valor ausente                 | Campos sem valor                       | Alerta de campo obrigatório       | Exceção     | Alta       | ✔️         |
+| CT06 | Conta não selecionada         | Dados sem conta                        | Alerta “Selecione uma conta”      | Exceção     | Alta       | ✔️         |
+| CT07 | Data futura                   | Data: 2100                             | Alerta “Data inválida”            | Exceção     | Média      |            |
+| CT08 | Edição antes da confirmação   | Dados preenchidos, usuário altera algo | Sistema salva versão editada      | Principal   | Média      |            |
+| CT09 | Verificação de saldo          | Após salvar despesa                    | Conta tem saldo reduzido          | Pós-cond.   | Alta       | ✔️         |
+| CT10 | Verificação de alerta de meta | Despesa ultrapassa limite da meta      | Sistema gera notificação          | Extensão    | Alta       | ✔️         |
 
 ---
 
@@ -561,12 +561,12 @@ RF22 | O sistema deve permitir aplicar valores em contas de investimento.
 
 ### Casos de Teste Derivados
 
-| ID     | Descrição do Caso de Teste       | Entrada                       | Resultado Esperado                  | Fluxo        |
-| ------ | -------------------------------- | ----------------------------- | ----------------------------------- | ------------ |
-| CT-R01 | Receita comum                    | Valor, data, origem, tipo     | Receita registrada corretamente     | Principal    |
-| CT-R02 | Receita recorrente               | Valor + tipo = recorrente     | Receita marcada e agendada          | Principal    |
-| CT-R03 | Receita com valor inválido       | Valor ausente ou negativo     | Sistema exibe erro “valor inválido” | Exceção      |
-| CT-R04 | Receita com data futura inválida | Data além do limite permitido | Sistema exibe alerta de validação   | Exceção      |
-| CT-R05 | Confirmar persistência           | Receita registrada            | Receita salva com vínculo à conta   | Pós-condição |
+| ID   | Descrição                        | Entrada                              | Resultado Esperado               | Fluxo     | Prioridade | Tipo (BVT) |
+| ---- | -------------------------------- | ------------------------------------ | -------------------------------- | --------- | ---------- | ---------- |
+| CT11 | Receita válida                   | valor, origem, tipo, data            | Receita registrada               | Principal | Alta       | ✔️         |
+| CT12 | Receita eventual                 | tipo=eventual                        | Receita salva corretamente       | Principal | Média      |            |
+| CT13 | Receita recorrente               | tipo=recorrente                      | Receita programada no sistema    | Principal | Média      |            |
+| CT14 | Valor ausente                    | origem, tipo preenchido, valor vazio | Sistema alerta “Informe o valor” | Exceção   | Alta       | ✔️         |
+| CT15 | Verificação de saldo pós-receita | Receita de R\$100                    | Saldo da conta aumenta           | Pós-cond. | Alta       | ✔️         |
 
 
