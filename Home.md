@@ -458,57 +458,6 @@ RF22 | O sistema deve permitir aplicar valores em contas de investimento.
 
 # 7. Especificação de Táticas e Padrões de Projeto e Arquitetura
 
-## Padrão de Arquitetura: MVC (Model-View-Controller)
-
-O projeto adota a arquitetura **MVC (Model-View-Controller)** com o objetivo de separar as responsabilidades entre as camadas do sistema, melhorando a manutenção e a escalabilidade da aplicação.
-
-- **Modelo (Model):** Representa as entidades principais do sistema como `Despesa`, `Receita`, `Categoria` e `Usuário`, sendo responsáveis por encapsular os dados e a lógica de negócio.
-- **Visão (View):** Responsável pela interface com o usuário, fornecendo telas para cadastro, listagem e consulta de dados.
-- **Controle (Controller):** Gerencia a interação entre o usuário e o sistema, atuando como intermediário entre a `View` e o `Model`.
-
----
-
-## Padrões de Projeto
-
-### Repository
-
-Para o acesso e persistência de dados, foi adotado o padrão **Repository**, que encapsula a lógica de acesso a dados e fornece uma interface de alto nível para as classes da camada de serviço.
-
-> Essa tática favorece o desacoplamento entre a lógica de negócio e a persistência, facilitando testes unitários.
-
-### Singleton
-
-A classe de gerenciamento da instância do banco de dados utiliza o padrão **Singleton**, garantindo que apenas uma instância do banco esteja ativa durante a execução da aplicação.
-
-> Isso evita conflitos de acesso simultâneos e economiza recursos do sistema.
-
----
-
-## Táticas Arquiteturais Adotadas
-
-### Separação de Responsabilidades
-
-Cada classe e componente possui uma única responsabilidade clara e bem definida, seguindo o princípio de **coesão alta**.  
-Controladores cuidam da lógica de orquestração, enquanto os serviços se responsabilizam pela lógica de negócio.
-
-### Reutilização de Código
-
-Funcionalidades genéricas, como:
-- formatação de datas,
-- validação de entrada,
-- operações matemáticas,
-
-são isoladas em classes utilitárias para facilitar a reutilização em diferentes partes do sistema.
-
-### Facilidade de Testes
-
-O uso de interfaces nos repositórios e a separação das camadas possibilitam a aplicação de testes unitários, melhorando a confiabilidade da aplicação.
-
-# **POSSÍVEL VERSÃO 2.O DA ESPECIFICAÇÃO DE TÁTICAS E PADRÕES ARQUITETURAIS E DE PROJETO
-# 7. Especificação de Táticas e Padrões Arquiteturais e de Projeto
-
----
-
 ## Arquiteturas Aplicadas
 
 | Arquitetura                          | Objetivo                                                       | Aplicação no Projeto                                                                 |
