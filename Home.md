@@ -449,7 +449,7 @@ RF22 | O sistema deve permitir aplicar valores em contas de investimento.
 
 # 5. Diagrama de Classes de Projeto
 
-![image](https://github.com/user-attachments/assets/ddcea460-ec33-4fe1-8317-80b3a365e781)
+![image](https://github.com/user-attachments/assets/66048696-6c96-40c0-9b05-87dfbfdb5e80)
 
 
 # 6. Diagrama de Componentes com as interfaces explícitas
