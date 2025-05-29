@@ -580,8 +580,11 @@ O uso de interfaces nos repositórios e a separação das camadas possibilitam a
 ## Estratégia de Teste 
 
 **Tipo de Teste:** Funcional (Caixa-Preta)
+
 **Técnica:** Geração de Casos de Teste a partir de Fluxos dos Casos de Uso
+
 **Objetivo:** Validar se o sistema permite o correto lançamento de despesas e receitas em diferentes condições de entrada e fluxos alternativos.
+
 **Origem:** Especificação textual dos UC02 e UC03.
 
 ---
