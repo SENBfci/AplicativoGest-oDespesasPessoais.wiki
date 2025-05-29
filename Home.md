@@ -424,27 +424,27 @@ RF22 | O sistema deve permitir aplicar valores em contas de investimento.
 
 ## Caso Afiliar-se ao sistema:
 
-![image](https://github.com/user-attachments/assets/b84ff1fa-1b98-4fe8-8664-d8b02b8226bc)
+![image](https://github.com/user-attachments/assets/87b7e317-a1bd-41b7-aed7-1d4bb371233a)
 
 ## Caso Fazer Login
 
-![image](https://github.com/user-attachments/assets/a037711e-f91f-47c2-92c9-e6664360401b)
+![image](https://github.com/user-attachments/assets/1bb4980d-e3c2-4116-8464-0aa489148773)
 
 ## Caso Cadastrar Receita:
 
-![image](https://github.com/user-attachments/assets/319e5cbe-79e5-4d19-bc5e-b7a150d1246a)
+![image](https://github.com/user-attachments/assets/6cca6c1a-7991-4150-a3a2-7c073c2c423a)
 
 ## Caso Cadastrar Despesa:
 
-![image](https://github.com/user-attachments/assets/5a4e8a04-d29b-4f59-8929-8b8d3f7e076f)
+![image](https://github.com/user-attachments/assets/ab4f519a-6cbf-4bb7-b318-645bfcff9bef)
 
 ## Caso Planejar Projeção de Gastos
 
-![image](https://github.com/user-attachments/assets/d3383027-ef32-45a8-9367-0142d8a54b96)
+![image](https://github.com/user-attachments/assets/cde9986f-ef29-4d70-b138-e2d21fcff7d9)
 
 ## Caso Obter Dicas Financeiras
 
-![image](https://github.com/user-attachments/assets/7aec6ff0-a407-4704-9a56-63f5251e319a)
+![image](https://github.com/user-attachments/assets/37c0d167-1e01-4024-a1d7-486b3deaf6f6)
 
 
 # 5. Diagrama de Classes de Projeto
