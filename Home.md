@@ -574,7 +574,8 @@ O uso de interfaces nos repositórios e a separação das camadas possibilitam a
 
 # 8. Diagrama de Pacotes
 
-![Diagrama de Pacotes](https://github.com/user-attachments/assets/81fc05a4-3ce1-4e64-8e09-4c62b632d366)
+![Diagrama de Pacote](https://github.com/user-attachments/assets/fc6d456c-3121-4bfa-962d-0917dd170fb2)
+
 
 # 9. Plano de testes
 De acordo com **Sommerville (2016)** e **Pressman (2021)**, a estratégia de teste baseada em casos de uso é classificada como um **teste funcional (caixa-preta)**.
