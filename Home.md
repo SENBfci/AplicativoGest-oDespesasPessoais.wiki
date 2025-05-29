@@ -442,6 +442,10 @@ RF22 | O sistema deve permitir aplicar valores em contas de investimento.
 
 ![image](https://github.com/user-attachments/assets/d3383027-ef32-45a8-9367-0142d8a54b96)
 
+## Caso Obter Dicas Financeiras
+
+![image](https://github.com/user-attachments/assets/7aec6ff0-a407-4704-9a56-63f5251e319a)
+
 
 # 5. Diagrama de Classes de Projeto
 
